@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Developer Experience Survey 2026</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+
+<body>
+
+  <main class="container">
+
+    <section class="survey-card">
+
+      <header class="survey-header">
+        <h1 id="title">Developer Experience Survey 2026</h1>
+
+        <p id="description">
+          Help us understand modern developer tools,
+          workflows, and technologies.
+        </p>
+      </header>
+
+      <form id="survey-form">
+
+        <!-- NAME -->
+        <div class="form-group">
+          <label id="name-label" for="name">
+            Full Name
+          </label>
+
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your full name"
+            required
+          >
+        </div>
+
+        <!-- EMAIL -->
+        <div class="form-group">
+          <label id="email-label" for="email">
+            Email Address
+          </label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="Enter your email"
+            required
+          >
+        </div>
+
+        <!-- AGE -->
+        <div class="form-group">
+          <label id="number-label" for="number">
+            Years of Coding Experience
+          </label>
+
+          <input
+            type="number"
+            id="number"
+            name="experience"
+            placeholder="Years of experience"
+            min="0"
+            max="50"
+          >
+        </div>
+
+        <!-- ROLE -->
+        <div class="form-group">
+          <label for="dropdown">
+            Primary Role
+          </label>
+
+          <select id="dropdown" name="role">
+
+            <option disabled selected value>
+              Select your role
+            </option>
+
+            <option value="student">
+              Student
+            </option>
+
+            <option value="frontend">
+              Frontend Developer
+            </option>
+
+            <option value="backend">
+              Backend Developer
+            </option>
+
+            <option value="fullstack">
+              Full Stack Developer
+            </option>
+
+            <option value="designer">
+              UI/UX Designer
+            </option>
+
+          </select>
+        </div>
+
+        <!-- RADIO -->
+        <div class="form-group">
+
+          <p class="form-title">
+            Preferred Development Environment
+          </p>
+
+          <label class="inline-option">
+            <input
+              type="radio"
+              name="editor"
+              value="vscode"
+            >
+            VS Code
+          </label>
+
+          <label class="inline-option">
+            <input
+              type="radio"
+              name="editor"
+              value="vim"
+            >
+            Vim
+          </label>
+
+          <label class="inline-option">
+            <input
+              type="radio"
+              name="editor"
+              value="jetbrains"
+            >
+            JetBrains
+          </label>
+
+        </div>
+
+        <!-- CHECKBOX -->
+        <div class="form-group">
+
+          <p class="form-title">
+            Technologies You Use
+          </p>
+
+          <label class="inline-option">
+            <input
+              type="checkbox"
+              value="html"
+            >
+            HTML
+          </label>
+
+          <label class="inline-option">
+            <input
+              type="checkbox"
+              value="css"
+            >
+            CSS
+          </label>
+
+          <label class="inline-option">
+            <input
+              type="checkbox"
+              value="javascript"
+            >
+            JavaScript
+          </label>
+
+          <label class="inline-option">
+            <input
+              type="checkbox"
+              value="python"
+            >
+            Python
+          </label>
+
+          <label class="inline-option">
+            <input
+              type="checkbox"
+              value="react"
+            >
+            React
+          </label>
+
+        </div>
+
+        <!-- COMMENTS -->
+        <div class="form-group">
+
+          <label for="comments">
+            Additional Feedback
+          </label>
+
+          <textarea
+            id="comments"
+            name="comments"
+            rows="6"
+            placeholder="Share your thoughts..."
+          ></textarea>
+
+        </div>
+
+        <!-- SUBMIT -->
+        <button id="submit" type="submit">
+          Submit Survey
+        </button>
+
+      </form>
+
+    </section>
+
+  </main>
+
+  <script src="./js/app.js"></script>
+
+</body>
+</html>
