@@ -11,3 +11,13 @@ surveyForm.addEventListener("submit", (event) => {
   surveyForm.reset();
 
 });
+
+/* DARK MODE */
+
+const themeToggle = document.getElementById("theme-toggle");
+
+themeToggle.addEventListener("click", () => {
+
+  document.body.classList.toggle("dark-mode");
+
+});
